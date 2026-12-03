@@ -73,11 +73,18 @@ export const projects = [
         category: 'MOBILE',
         year: '2026',
         title: 'B-Aegis',
-        desc: 'App móvil de gestión integral de bicicletas: historial verificable, trazabilidad de custodia y registro de mantenimientos.',
+        desc: 'App móvil de órdenes de trabajo para talleres de bicicletas: inspección, repuestos, pagos e informe al cliente.',
         longDesc:
-            'Desarrollo de B-Aegis, una app móvil (iOS/Android) que funciona como el equivalente al SOAT de una bicicleta: perfil del vehículo con serial único, cadena de custodia entre propietarios y registro de mantenimientos verificados por talleres o autoreportados. Proyecto en curso, construido con React Native y Expo.',
+            'Desarrollo de B-Aegis, una app móvil (iOS/Android) para talleres de bicicletas: gestiona cada orden de trabajo de principio a fin (inspección, repuestos usados y pagos) y envía al cliente un informe de servicio en PDF con la marca del taller por WhatsApp o correo. Disponible en App Store y Google Play en Venezuela. Construida con React Native y Expo.',
         role: 'Mobile Developer',
-        link: '',
+        link: 'https://b-aegis.netlify.app/',
+        stores: [
+            { label: 'App Store', url: 'https://apps.apple.com/ve/app/b-aegis/id6816253837' },
+            {
+                label: 'Google Play',
+                url: 'https://play.google.com/store/apps/details?id=com.baegis.app',
+            },
+        ],
         stack: ['React Native', 'Expo', 'TypeScript', 'NativeWind', 'Zustand'],
     },
 ]

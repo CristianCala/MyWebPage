@@ -96,7 +96,7 @@
                         >
                     </a>
                     <a
-                        href="/img/CV-CristianCala.pdf"
+                        href="/img/CV-CristianCala-2026.pdf"
                         download
                         class="skew inline-block rounded-lg border-[1.5px] border-dark/20 px-7 py-4 text-sm font-bold tracking-wide text-dark no-underline"
                     >

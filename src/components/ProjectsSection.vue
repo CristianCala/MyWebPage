@@ -44,8 +44,8 @@
                     class="max-w-[340px] text-[15px] leading-relaxed text-cream/60"
                     style="text-wrap: pretty"
                 >
-                    Una parrilla de salida de trabajos backend, frontend y DevOps.
-                    Haz clic en cualquiera para ver el detalle.
+                    Una parrilla de salida de trabajos backend, frontend y DevOps. Haz clic en
+                    cualquiera para ver el detalle.
                 </p>
             </div>
 
@@ -213,17 +213,32 @@
                             >
                         </div>
 
-                        <a
-                            v-if="selected.link"
-                            :href="selected.link"
-                            target="_blank"
-                            rel="noopener"
-                            class="skew inline-block rounded-lg bg-red px-6.5 py-4 text-[13px] font-extrabold tracking-wide text-cream no-underline"
-                        >
-                            <span class="inline-flex items-center gap-2.5"
-                                >VISITAR PROYECTO <span class="text-[15px]">↗</span></span
+                        <div class="flex flex-wrap items-center gap-3">
+                            <a
+                                v-if="selected.link"
+                                :href="selected.link"
+                                target="_blank"
+                                rel="noopener"
+                                class="skew inline-block rounded-lg bg-red px-6.5 py-4 text-[13px] font-extrabold tracking-wide text-cream no-underline"
                             >
-                        </a>
+                                <span class="inline-flex items-center gap-2.5"
+                                    >VISITAR PROYECTO <span class="text-[15px]">↗</span></span
+                                >
+                            </a>
+                            <a
+                                v-for="store in selected.stores"
+                                :key="store.url"
+                                :href="store.url"
+                                target="_blank"
+                                rel="noopener"
+                                class="skew inline-block rounded-lg border border-cream/25 px-5 py-4 text-[13px] font-extrabold tracking-wide text-cream no-underline transition-colors hover:border-red"
+                            >
+                                <span class="inline-flex items-center gap-2.5"
+                                    >{{ store.label.toUpperCase() }}
+                                    <span class="text-[15px]">↗</span></span
+                                >
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
